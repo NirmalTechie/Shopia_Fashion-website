@@ -1,4 +1,4 @@
 ggfhhuyyhhhhhjjyygghhbv   bggc
  mirmmal
 enenhhe gg
-. nyunnjjybnkkkunnnbbb  uuggy
+. nn  uuggy
